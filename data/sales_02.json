@@ -1,0 +1,5 @@
+[
+    {"transaction_id": "T004", "amount": 300.75, "timestamp": "2026-03-27 13:00:00", "customer_id": "C004"},
+    {"transaction_id": "T005", "amount": 45.00, "timestamp": "2026-03-27 14:00:00", "customer_id": null},
+    {"transaction_id": "T006", "amount": 0, "timestamp": "2026-03-27 15:00:00", "customer_id": "C006"}
+]

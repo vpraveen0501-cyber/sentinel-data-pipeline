@@ -1,0 +1,7 @@
+polars
+pydantic
+duckdb
+loguru
+click
+rich
+pyarrow
